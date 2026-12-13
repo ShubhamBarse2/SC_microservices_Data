@@ -1,0 +1,35 @@
+{
+  "info": {
+    "name": "E-Commerce Microservices (via API Gateway :8080)",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Create Customer",
+      "request": {
+        "method": "POST",
+        "header": [{"key": "Content-Type", "value": "application/json"}],
+        "body": {"mode": "raw", "raw": "{\"name\": \"Aarav Kulkarni\", \"email\": \"aarav@example.com\", \"phone\": \"+919876543210\", \"city\": \"Pune\"}"},
+        "url": "http://localhost:8080/api/customers"
+      }
+    },
+    {
+      "name": "Create Product",
+      "request": {
+        "method": "POST",
+        "header": [{"key": "Content-Type", "value": "application/json"}],
+        "body": {"mode": "raw", "raw": "{\"sku\": \"LAP-PRO-15\", \"name\": \"Developer Laptop 15\", \"description\": \"16GB RAM, 512GB NVMe\", \"price\": 75000.00, \"stockQuantity\": 25}"},
+        "url": "http://localhost:8080/api/products"
+      }
+    },
+    {
+      "name": "Place Order",
+      "request": {
+        "method": "POST",
+        "header": [{"key": "Content-Type", "value": "application/json"}],
+        "body": {"mode": "raw", "raw": "{\"customerId\": 1, \"productId\": 1, \"quantity\": 2, \"paymentMethod\": \"UPI\"}"},
+        "url": "http://localhost:8080/api/orders"
+      }
+    }
+  ]
+}
